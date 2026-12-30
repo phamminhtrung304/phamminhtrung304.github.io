@@ -40,6 +40,7 @@ p{margin:0 0 1rem}
 .cert{display:grid;grid-template-columns:9.5rem 1fr;gap:1.1rem;align-items:start}
 .cert .thumb{display:block;border:1px solid var(--line);background:#fff;border-radius:6px;overflow:hidden;aspect-ratio:4/3}
 .cert .thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.posts{padding-left:1.2rem}.posts li{margin-bottom:.6rem}.posts .meta{display:inline}
 .meta{margin:0;color:var(--muted);font-size:1rem;line-height:1.55}
 .meta+.meta{margin-top:.15rem}
 .open{display:inline-block;margin-top:.45rem;font-size:1rem}
